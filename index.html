@@ -1,0 +1,22 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Adriatic Trip Budget Calculator</title>
+<style>body{font-family:system-ui,sans-serif;max-width:420px;margin:auto;padding:20px}label{display:block;margin:12px 0}input{width:100%;padding:10px;box-sizing:border-box;font-size:16px}output{display:block;font-size:1.4em;font-weight:bold;margin:20px 0}</style></head>
+<body>
+<h1>Trip Budget Calculator</h1>
+<p>Enter your own estimates in euros.</p>
+<label>Days<input id="d" type="number" min="0"></label>
+<label>Travellers<input id="p" type="number" min="0"></label>
+<label>Stay per night (whole group)<input id="s" type="number" min="0"></label>
+<label>Food per person per day<input id="f" type="number" min="0"></label>
+<label>Transport and activities (total)<input id="t" type="number" min="0"></label>
+<output id="o">Total: €0</output>
+<p><a href="https://croatiatravels.net/">Travel guides: Croatia Travels</a></p>
+<script>
+const v=id=>Math.max(0,+document.getElementById(id).value||0);
+document.addEventListener('input',()=>{
+  const total=v('d')*v('s')+v('d')*v('p')*v('f')+v('t');
+  document.getElementById('o').textContent='Total: €'+Math.round(total);
+});
+</script>
+</body></html>
