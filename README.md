@@ -1,1 +1,13 @@
 # adriatic-travel-notes
+# Adriatic Travel Notes
+
+Short, practical notes for planning a trip to Montenegro and Croatia.
+
+## Guides
+- [Dubrovnik to Montenegro: how to get there](dubrovnik-to-montenegro.md)
+
+## Tools
+- Trip budget calculator (open `index.html` through the Pages link in this repository's About section)
+
+Maintained by the author of [Croatia Travels](https://croatiatravels.net/).
+Found outdated information? Please open an issue.
