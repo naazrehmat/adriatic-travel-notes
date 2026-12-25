@@ -9,5 +9,7 @@ Short, practical notes for planning a trip to Montenegro and Croatia.
 ## Tools
 - Trip budget calculator (open `index.html` through the Pages link in this repository's About section)
 
-Maintained by the author of [Croatia Travels](https://croatiatravels.net/).
+Maintained by the author of [Croatia Travels](https://croatiatravels.net/)
 Found outdated information? Please open an issue.
+[Best time to visit Croatia](best-time-to-visit-croatia.md)
+[Trip budget calculator](https://naazrehmat.github.io/adriatic-travel-notes/)
