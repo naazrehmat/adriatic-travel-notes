@@ -5,6 +5,7 @@ Short, practical notes for planning a trip to Montenegro and Croatia.
 
 ## Guides
 - [Dubrovnik to Montenegro: how to get there](dubrovnik-to-montenegro.md)
+- - [Sveti Stefan: what can you actually visit?](sveti-stefan.md)
 
 ## Tools
 - Trip budget calculator (open `index.html` through the Pages link in this repository's About section)
